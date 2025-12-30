@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Thông Tin Sinh Viên</title>
+</head>
+<body>
+
+<form>
+<table cellpadding="6">
+
+    <h3>Đăng ký sinh viên mới</h3>
+    <tr>
+        <td>Họ và tên
+            <input type="text" value="Nguyễn Văn An" size="20"></td>
+    </tr>
+
+    <tr>
+        <td>Ngày sinh đầy đủ
+            <input type="date" value="2005-03-15"></td>
+    </tr>
+
+    <tr>
+        <td>Tháng và năm nhập học
+            <input type="month" value="2023-09"></td>
+    </tr>
+
+    <tr>
+        <td>Thời gian học
+            <input type="time" value="08:00"></td>
+    </tr>
+
+    <tr>
+        <td>Giới tính
+            <input type="radio" name="gt"> Nam
+            <input type="radio" name="gt"> Nữ
+            <input type="radio" name="gt" checked> Khác
+        </td>
+    </tr>
+
+    <tr>
+        <td>Email sinh viên
+            <input type="email" value="sinhvien@university.edu.vn" size="20"></td>
+    </tr>
+
+    <tr>
+        <td>Mật khẩu
+            <input type="password" value="123456" size="15"></td>
+    </tr>
+
+    <tr>
+        <td>Mục tiêu học tập <textarea cols="40" rows="4">Muốn trở thành lập trình viên giỏi và đóng góp cho xã hội</textarea>
+        </td>
+    </tr>
+
+    <tr>
+        <td>Cơ sở
+            <select>
+                <option>Hà Nội</option>
+                <option>TP.HCM</option>
+                <option>Đà Nẵng</option>
+            </select>
+        </td>
+    </tr>
+
+    <tr>
+        <td>Ảnh thẻ sinh viên
+            <input type="file"></td>
+    </tr>
+
+    <tr>
+        <td>Môn học yêu thích
+            <input type="checkbox" checked> Toán học
+            <input type="checkbox" checked> Lập trình
+            <input type="checkbox"> Tiếng Anh
+            <input type="checkbox"> Vật lý
+        </td>
+    </tr>
+
+    <tr>
+        <td>Tiến độ học tập
+            <input type="range"></td>
+    </tr>
+
+    <tr>
+        <td>Năm học thứ
+            <input type="text" name="year" value="2" size="5"></td>
+    </tr>
+
+    <tr>
+        <td>Tìm kiếm khóa học
+            <input type="search" value="Khoa học máy tính" size="20"></td>
+    </tr>
+
+    <tr>
+        <td>Màu sắc yêu thích
+            <input type="color" value="#000000"></td>
+    </tr>
+
+    <tr>
+        <td>
+            <input type="reset" value="Hủy">
+            <input type="reset" value="Làm mới">
+            <input type="submit" value="Gửi">
+        </td>
+    </tr>
+
+</table>
+</form>
+
+</body>
+</html>
